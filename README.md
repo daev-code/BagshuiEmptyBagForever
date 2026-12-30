@@ -2,7 +2,7 @@
 
 Adds an **Empty Bag** button to the [Bagshui](https://github.com/absir/Bagshui) toolbar,
 next to Organize and Restack. For the WoW Forever client (Interface 16001) with a Forever port
-of Bagshui. Playing on WoW 1.12? Use
+of Bagshui. Not tested on Blizzard's servers. Playing on WoW 1.12? Use
 [BagshuiEmptyBag](https://github.com/daev-code/BagshuiEmptyBag) instead.
 
 ## Usage
