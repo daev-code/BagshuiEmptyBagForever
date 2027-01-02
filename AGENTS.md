@@ -1,6 +1,6 @@
 # AGENTS.md - BagshuiEmptyBagForever
 
-Companion addon for the Forever port of [Bagshui](https://octowow.st/git/nubolfogef/Bagshui). What it does for players (clicks, behaviour) is in `README.md`; this file covers internals and how to work on it.
+Companion addon for [BagshuiOFC](https://octowow.st/git/nubolfogef/BagshuiOFC), the Forever port of Bagshui. What it does for players (clicks, behaviour) is in `README.md`; this file covers internals and how to work on it.
 
 Files: `BagshuiEmptyBagForever.toc`, `BagshuiEmptyBagForever.lua`, `README.md` (user docs), this file.
 
@@ -13,6 +13,8 @@ Files: `BagshuiEmptyBagForever.toc`, `BagshuiEmptyBagForever.lua`, `README.md` (
   - `UpdateToolbar`: keeps the button's enabled/lit state in sync.
 - Installed between Bagshui's `ADDON_LOADED` and `PLAYER_LOGIN` (when it builds its
   windows).
+- Works with the folder names `BagshuiOFC` and `Bagshui` (before the port was renamed). Both use the
+  global `Bagshui`; only the icon path differs. They are `OptionalDeps`, and a missing one is reported at login.
 - Moves are queued about 0.15 s apart (Bagshui's restack pace).
 
 ## Environment

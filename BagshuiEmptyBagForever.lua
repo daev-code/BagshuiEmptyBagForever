@@ -17,13 +17,25 @@
 --
 -- The WoW Forever version. The WoW 1.12 one is https://github.com/daev-code/BagshuiEmptyBag
 
+-- Bagshui's Forever port is called BagshuiOFC since its version 1.0.0; either name works. The .toc can't require "one of these",
+-- so a missing Bagshui is reported here.
+if not (Bagshui and Bagshui.environment) then
+	local notice = CreateFrame("Frame")
+	notice:RegisterEvent("PLAYER_LOGIN")
+	notice:SetScript("OnEvent", function()
+		DEFAULT_CHAT_FRAME:AddMessage("|cffd9c78cBagshui Empty Bag:|r needs the addon BagshuiOFC (or the older Bagshui), which isn't loaded.")
+	end)
+	return
+end
+local BAGSHUI_FOLDER = C_AddOns.IsAddOnLoaded("BagshuiOFC") and "BagshuiOFC" or "Bagshui"
+
 -- Use the same globals as Bagshui. Its Forever port has a private table, which provides the 1.12 functions and `this`, `event` and
 -- `arg1`, so nothing here may bypass it or write to the game's own globals.
-if Bagshui and Bagshui.environment and Bagshui.environment._G then
+if Bagshui.environment._G then
 	setfenv(1, Bagshui.environment._G)
 end
 
-local TEXTURE = "Interface\\AddOns\\Bagshui\\Images\\Icons\\Remove"
+local TEXTURE = "Interface\\AddOns\\" .. BAGSHUI_FOLDER .. "\\Images\\Icons\\Remove"
 local STEP_DELAY = 0.15      -- seconds between moves (same pace as Bagshui's restack)
 local LOCK_RETRIES = 20      -- steps to wait on a locked slot before skipping it
 

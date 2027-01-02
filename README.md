@@ -1,8 +1,8 @@
 # Bagshui Empty Bag (WoW Forever)
 
-Adds an **Empty Bag** button to the [Bagshui](https://octowow.st/git/nubolfogef/Bagshui) toolbar,
-next to Organize and Restack. For the WoW Forever client (Interface 16001) with that Forever port
-of Bagshui. Not tested on Blizzard's servers. Playing on WoW 1.12? Use
+Adds an **Empty Bag** button to the [BagshuiOFC](https://octowow.st/git/nubolfogef/BagshuiOFC) toolbar,
+next to Organize and Restack. For the WoW Forever client (Interface 16001). BagshuiOFC is the
+Forever port of Bagshui; its older versions, still called Bagshui, work too. Not tested on Blizzard's servers. Playing on WoW 1.12? Use
 [BagshuiEmptyBag](https://github.com/daev-code/BagshuiEmptyBag) instead.
 
 ## Usage
