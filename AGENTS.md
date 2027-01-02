@@ -1,6 +1,6 @@
 # AGENTS.md - BagshuiEmptyBagForever
 
-Companion addon for a Forever port of [Bagshui](https://github.com/absir/Bagshui). What it does for players (clicks, behaviour) is in `README.md`; this file covers internals and how to work on it.
+Companion addon for the Forever port of [Bagshui](https://octowow.st/git/nubolfogef/Bagshui). What it does for players (clicks, behaviour) is in `README.md`; this file covers internals and how to work on it.
 
 Files: `BagshuiEmptyBagForever.toc`, `BagshuiEmptyBagForever.lua`, `README.md` (user docs), this file.
 
